@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Successful</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card success-card">
+      <h1>Payment Successful</h1>
+      <p><strong>Item purchased:</strong> Test Item</p>
+      <p><strong>Amount charged:</strong> $1.00</p>
+      <p><strong>Confirmation:</strong> Your transaction completed successfully.</p>
+      <p><strong>Date/Time:</strong> <span id="timestamp"></span></p>
+      <a class="back-link" href="/">Return to Homepage</a>
+    </section>
+  </main>
+
+  <script>
+    const now = new Date();
+    document.getElementById('timestamp').textContent = now.toLocaleString();
+  </script>
+</body>
+</html>
